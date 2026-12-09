@@ -3,36 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - 暮らしリマインダー</title>
+  <script>
+    // 端末の言語が日本語でなければ、その言語のページへ移る(URL に lang= がある時は移らない)
+    (function () {
+      if (/[?&]lang=/.test(location.search)) return;
+      var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+      if (!l || /^ja(-|$)/.test(l)) return;
+      var s = /^ko(-|$)/.test(l) ? 'ko' : /^zh(-|$)/.test(l) ? 'zh-Hant' : 'en';
+      location.replace('privacy-' + s + '.html' + location.hash);
+    })();
+  </script>
+  <title>プライバシーポリシー - 暮らしリマインダー</title>
   <style>
     body { font-family: -apple-system, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 24px; color: #333; line-height: 1.7; }
     h1 { font-size: 24px; }
     h2 { font-size: 18px; margin-top: 32px; }
+    .lang { font-size: 14px; color: #666; }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p>Last updated: October 6, 2026</p>
+  <p class="lang">日本語 ・ <a href="privacy-en.html">English</a> ・ <a href="privacy-ko.html">한국어</a> ・ <a href="privacy-zh-Hant.html">繁體中文</a></p>
+  <h1>プライバシーポリシー</h1>
+  <p>最終更新日: 2026年12月9日</p>
 
-  <h2>Information We Collect</h2>
-  <p>暮らしリマインダー (Kurashi Reminder) does not collect any personal information. All tasks, categories, memos, TODO lists, and attached photos are stored only on your device. No account registration is required, and no data is transmitted to our servers or any external server operated by us.</p>
+  <h2>収集する情報</h2>
+  <p>暮らしリマインダーは、個人情報を収集しません。タスク・カテゴリ・メモ・TODOリスト・添付した写真は、すべてお使いの端末の中だけに保存されます。アカウントの登録は不要で、開発者のサーバーや開発者が運営する外部のサーバーへデータを送信することはありません。</p>
 
-  <h2>Notifications</h2>
-  <p>The app uses local notifications to remind you of your tasks. Notifications are scheduled on your device and do not require any server communication.</p>
+  <h2>通知</h2>
+  <p>タスクをお知らせするために、端末内の通知(ローカル通知)を使います。通知は端末の中で予約され、サーバーとの通信は行いません。</p>
 
-  <h2>Photo Library</h2>
-  <p>When you attach a photo to a task or category note, the app lets you select images from your photo library. Selected photos are saved only within the app on your device and are never uploaded or shared with third parties.</p>
+  <h2>写真</h2>
+  <p>タスクやカテゴリの固定メモに写真を添付する時に、写真ライブラリから画像を選べます。選んだ写真は端末内のアプリの中だけに保存され、アップロードしたり第三者と共有したりすることはありません。</p>
 
-  <h2>Microphone and Speech Recognition</h2>
-  <p>The voice input feature uses the microphone and Apple's speech recognition to convert your speech into text for creating tasks. On supported devices, speech recognition is performed entirely on the device. On devices that do not support on-device recognition, audio may be sent to Apple to process your request, in accordance with Apple's privacy policy. The app does not store or record your audio.</p>
+  <h2>マイクと音声認識</h2>
+  <p>音声入力では、話した内容をタスクの文章として入力するために、マイクと Apple の音声認識を使います。対応する端末では、音声認識は端末の中だけで行われます。端末内での認識に対応していない端末では、Apple のプライバシーポリシーに従い、処理のために音声が Apple に送られることがあります。アプリが音声を保存・録音することはありません。</p>
 
-  <h2>Widgets</h2>
-  <p>The home screen widget displays today's tasks using data shared only between the app and its widget on your device.</p>
+  <h2>文章からの読み取り</h2>
+  <p>「文章で入力」の読み取りは、端末内のルール、または端末内の AI(Apple Intelligence)で行います。入力した文章が端末の外に送信されることはありません。</p>
 
-  <h2>Third-Party Services</h2>
-  <p>暮らしリマインダー uses Apple's StoreKit for in-app purchases. Apple's privacy policy applies to any purchase transactions.</p>
+  <h2>ウィジェット</h2>
+  <p>ホーム画面のウィジェットは、端末内でアプリとウィジェットの間だけで共有するデータを使って、今日のタスクを表示します。</p>
 
-  <h2>Contact</h2>
-  <p>If you have any questions, please contact us at: <a href="mailto:yu.yu.app.suport+kurashireminder@outlook.jp">yu.yu.app.suport+kurashireminder@outlook.jp</a></p>
+  <h2>第三者のサービス</h2>
+  <p>アプリ内課金には Apple の StoreKit を使います。購入の取引には Apple のプライバシーポリシーが適用されます。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>ご不明な点は、こちらまでご連絡ください: <a href="mailto:yu.yu.app.suport+kurashireminder@outlook.jp">yu.yu.app.suport+kurashireminder@outlook.jp</a></p>
 </body>
 </html>
